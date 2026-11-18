@@ -12,6 +12,10 @@
 Linjia Song, Kai Yao, Lingyu Li. "Trusted but isolated: how perceived trust from leaders leads to workplace exclusion through being the target of envy". *Frontiers in Psychology* 16 (2025), article 1680581.
 DOI: <https://doi.org/10.3389/fpsyg.2025.1680581> · Europe PMC: <https://europepmc.org/article/PMC/PMC12507757>
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The two files are the article's supplementary material (`Data_Sheet_1.CSV`, `Data_Sheet_2.CSV`, copied here as `Data_Sheet_1.csv` and `Data_Sheet_2.csv`).
@@ -201,7 +205,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "The author(s) declare that no financial support was received for the research and/or publication of this article."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
